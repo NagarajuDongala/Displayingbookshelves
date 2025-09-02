@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Urban Ladder Ordered Suite" verbose="1" parallel="false">
+  <test name="Login">
+    <classes>
+      <class name="com.displaybookselves.runners.LoginRunner"/>
+    </classes>
+  </test>
+  <test name="Social Media">
+    <classes>
+      <class name="com.displaybookselves.runners.SocialMediaRunner"/>
+    </classes>
+  </test>
+  <test name="Find Store">
+    <classes>
+      <class name="com.displaybookselves.runners.FindStoreRunner"/>
+    </classes>
+  </test>
+  <test name="Home">
+    <classes>
+      <class name="com.displaybookselves.runners.HomeRunner"/>
+    </classes>
+  </test>
+  <test name="Book Shelves">
+    <classes>
+      <class name="com.displaybookselves.runners.BookShelvesRunner"/>
+    </classes>
+  </test>
+  <test name="Study Chair">
+    <classes>
+      <class name="com.displaybookselves.runners.StudyChairRunner"/>
+    </classes>
+  </test>
+  <test name="Being At Home">
+    <classes>
+      <class name="com.displaybookselves.runners.BeingAtHomeRunner"/>
+    </classes>
+  </test>
+  <test name="Wishlist">
+    <classes>
+      <class name="com.displaybookselves.runners.WishListRunner"/>
+    </classes>
+  </test>
+  <test name="Shipping Address">
+    <classes>
+      <class name="com.displaybookselves.runners.ShippingAddressRunner"/>
+    </classes>
+  </test>
+  <test name="Help Page">
+    <classes>
+      <class name="com.displaybookselves.runners.HelpPageRunner"/>
+    </classes>
+  </test>
+</suite>

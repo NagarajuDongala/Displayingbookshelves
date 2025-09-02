@@ -1,0 +1,5 @@
+email	password	scenario
+	Nagaraju@5200	missing_email
+nagaraju@gmail.com		missing_password
+nagaraju@gmail.com	WrongPass123	invalid_login
+nagaraju@gmail.com	Nagaraju@5200	valid_login

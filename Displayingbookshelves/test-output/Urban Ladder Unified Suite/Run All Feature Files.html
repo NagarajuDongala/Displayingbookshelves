@@ -1,0 +1,356 @@
+<html>
+<head>
+<title>TestNG:  Run All Feature Files</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Run All Feature Files</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>6/7/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Aug 23 22:38:03 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>159 seconds (159166 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add a product to wishlist and proceed to checkout", "Wishlist and Checkout Flow"</td>
+<td><div><pre>org.openqa.selenium.WebDriverException: unknown error: JavaScript code failed
+from unknown command: &apos;Runtime.evaluate&apos; wasn&apos;t found
+  (Session info: chrome=138.0.7204.101)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c5550d6989c00df279a8fd83c0009fb0, maximizeCurrentWindow {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\2421198\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49354}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49354/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c5550d6989c00df279a8fd83c0009fb0
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteWebDriverOptions$RemoteWindow.maximize(RemoteWebDriver.java:1060)
+	at com.displaybookselves.stepdefinitions.WishListSteps.i_am_on_the_homepage(WishListSteps.java:22)
+	at ✽.I am on the Urban Ladder homepage for wishlist(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_08_wishList.feature:4)
+... Removed 3 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace697975769", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace697975769'><pre>org.openqa.selenium.WebDriverException: unknown error: JavaScript code failed
+from unknown command: &apos;Runtime.evaluate&apos; wasn&apos;t found
+  (Session info: chrome=138.0.7204.101)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c5550d6989c00df279a8fd83c0009fb0, maximizeCurrentWindow {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\2421198\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49354}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49354/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c5550d6989c00df279a8fd83c0009fb0
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteWebDriverOptions$RemoteWindow.maximize(RemoteWebDriver.java:1060)
+	at com.displaybookselves.stepdefinitions.WishListSteps.i_am_on_the_homepage(WishListSteps.java:22)
+	at ✽.I am on the Urban Ladder homepage for wishlist(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_08_wishList.feature:4)
+</pre></div></td>
+<td>8</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Filter bookshelves and save top 3 to Excel", "Filter and extract top 3 bookshelves"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;com.displaybookselves.pages.Homepage.clickOnBookshelves()&quot; because &quot;this.homepage&quot; is null
+	at com.displaybookselves.stepdefinitions.BookShelvesSteps.i_am_on_the_book_shelves_page(BookShelvesSteps.java:29)
+	at ✽.I am on the BookShelves page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_05_bookShelves.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1876028021", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1876028021'><pre>java.lang.NullPointerException: Cannot invoke &quot;com.displaybookselves.pages.Homepage.clickOnBookshelves()&quot; because &quot;this.homepage&quot; is null
+	at com.displaybookselves.stepdefinitions.BookShelvesSteps.i_am_on_the_book_shelves_page(BookShelvesSteps.java:29)
+	at ✽.I am on the BookShelves page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_05_bookShelves.feature:4)
+</pre></div></td>
+<td>0</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Fill shipping address with invalid data", "Shipping Address Form Validation"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the Urban Ladder checkout page&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;I am on the Urban Ladder checkout page&quot;)
+public void i_am_on_the_urban_ladder_checkout_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fill the shipping address form with invalid data from Excel sheet {string}&quot;)
+public void i_fill_the_shipping_address_form_with_invalid_data_from_excel_sheet(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the {string} button should be disabled and an error message should be displayed&quot;)
+public void the_button_should_be_disabled_and_an_error_message_should_be_displayed(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.I am on the Urban Ladder checkout page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_09_shippingAddress.feature:9)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1317731757", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1317731757'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the Urban Ladder checkout page&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;I am on the Urban Ladder checkout page&quot;)
+public void i_am_on_the_urban_ladder_checkout_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fill the shipping address form with invalid data from Excel sheet {string}&quot;)
+public void i_fill_the_shipping_address_form_with_invalid_data_from_excel_sheet(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the {string} button should be disabled and an error message should be displayed&quot;)
+public void the_button_should_be_disabled_and_an_error_message_should_be_displayed(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.I am on the Urban Ladder checkout page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_09_shippingAddress.feature:9)
+</pre></div></td>
+<td>0</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extract product categories after search and save to Excel", "Category Extraction from Search"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.cssSelector: ul.clearfix.options[data-filter-name=&apos;primary_category&apos;] li.option (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\2421198\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49162}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49162/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a8fdfb82c11cb590730edc995196c5c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.displaybookselves.pages.BeingAtHome.getCategoryList(BeingAtHome.java:64)
+	at com.displaybookselves.stepdefinitions.BeingAtHomeSteps.i_should_extract_and_save_categories(BeingAtHomeSteps.java:37)
+	at ✽.I should extract all available categories and save them to Excel sheet named &quot;SearchCategories&quot;(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_07_beingAtHome.feature:6)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2077138148", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2077138148'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all elements located by By.cssSelector: ul.clearfix.options[data-filter-name=&apos;primary_category&apos;] li.option (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\2421198\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49162}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49162/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9a8fdfb82c11cb590730edc995196c5c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.displaybookselves.pages.BeingAtHome.getCategoryList(BeingAtHome.java:64)
+	at com.displaybookselves.stepdefinitions.BeingAtHomeSteps.i_should_extract_and_save_categories(BeingAtHomeSteps.java:37)
+	at ✽.I should extract all available categories and save them to Excel sheet named &quot;SearchCategories&quot;(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_07_beingAtHome.feature:6)
+</pre></div></td>
+<td>24</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Fill shipping address with valid data", "Shipping Address Form Validation"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the Urban Ladder checkout page&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;I am on the Urban Ladder checkout page&quot;)
+public void i_am_on_the_urban_ladder_checkout_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fill the shipping address form with valid data from Excel sheet {string}&quot;)
+public void i_fill_the_shipping_address_form_with_valid_data_from_excel_sheet(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the {string} button should be enabled&quot;)
+public void the_button_should_be_enabled(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.I am on the Urban Ladder checkout page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_09_shippingAddress.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1877732417", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1877732417'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the Urban Ladder checkout page&apos; and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;I am on the Urban Ladder checkout page&quot;)
+public void i_am_on_the_urban_ladder_checkout_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;I fill the shipping address form with valid data from Excel sheet {string}&quot;)
+public void i_fill_the_shipping_address_form_with_valid_data_from_excel_sheet(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;the {string} button should be enabled&quot;)
+public void the_button_should_be_enabled(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.I am on the Urban Ladder checkout page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_09_shippingAddress.feature:4)
+</pre></div></td>
+<td>0</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Navigate to Bookshelves section from homepage", "Homepage Navigation"</td>
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (73c9d3c0cf85fe8a11075c1d29ef4081)] -&gt; xpath: //a[@href=&apos;/bookshelf?src=g_topnav_living_living-storage_bookshelves&apos;]] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\2421198\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64831}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64831/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 73c9d3c0cf85fe8a11075c1d29ef4081
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.displaybookselves.pages.Homepage.clickOnBookshelves(Homepage.java:43)
+	at com.displaybookselves.stepdefinitions.HomepageSteps.i_click_on_bookshelves_section(HomepageSteps.java:14)
+	at ✽.I click on the Bookshelves section(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_04_home.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace731915467", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace731915467'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (73c9d3c0cf85fe8a11075c1d29ef4081)] -&gt; xpath: //a[@href=&apos;/bookshelf?src=g_topnav_living_living-storage_bookshelves&apos;]] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.35.0&apos;, revision: &apos;1c58e5028b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\2421198\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64831}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64831/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 73c9d3c0cf85fe8a11075c1d29ef4081
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.displaybookselves.pages.Homepage.clickOnBookshelves(Homepage.java:43)
+	at com.displaybookselves.stepdefinitions.HomepageSteps.i_click_on_bookshelves_section(HomepageSteps.java:14)
+	at ✽.I click on the Bookshelves section(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_04_home.feature:4)
+</pre></div></td>
+<td>10</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search for delivery estimate in Help section", "Help Page Search Functionality"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the Urban Ladder homepage for help page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given(&quot;I am on the Urban Ladder homepage for help page&quot;)
+public void i_am_on_the_urban_ladder_homepage_for_help_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.I am on the Urban Ladder homepage for help page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_10_helppage.feature:4)
+</pre></div><a href='#' onClick='toggleBox("stack-trace925037469", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace925037469'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;I am on the Urban Ladder homepage for help page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Given(&quot;I am on the Urban Ladder homepage for help page&quot;)
+public void i_am_on_the_urban_ladder_homepage_for_help_page() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.I am on the Urban Ladder homepage for help page(file:///C:/Users/2421198/Downloads/final_project/Displayingbookselves/src/test/resources/features/TC_10_helppage.feature:4)
+</pre></div></td>
+<td>0</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with valid credentials from Excel", "Login to Urban Ladder"</td>
+<td></td>
+<td>11</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extract top 3 study chairs and save to Excel", "Study Chair Extraction"</td>
+<td></td>
+<td>25</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Extract store locations and save to Excel", "Find Store Locations"</td>
+<td></td>
+<td>28</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Instagram redirection", "Social Media Redirection Validation"</td>
+<td></td>
+<td>5</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Pinterest redirection", "Social Media Redirection Validation"</td>
+<td></td>
+<td>4</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+<tr>
+<td title='com.displaybookselves.runners.TestRun.runScenario()'><b>runScenario</b><br>Test class: com.displaybookselves.runners.TestRun<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Facebook redirection", "Social Media Redirection Validation"</td>
+<td></td>
+<td>9</td>
+<td>com.displaybookselves.runners.TestRun@49912c99</td></tr>
+</table><p>
+</body>
+</html>

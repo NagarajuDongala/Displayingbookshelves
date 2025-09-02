@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Urban Ladder Unified Suite" verbose="1" parallel="false">
+
+  <test name="Run All Feature Files">
+  
+    <classes>
+      <class name="com.displaybookselves.runners.TestRun"/>
+      <class name="com.displaybookselves.runners.FailedTestRun"/>
+    </classes>
+  </test>
+
+</suite>

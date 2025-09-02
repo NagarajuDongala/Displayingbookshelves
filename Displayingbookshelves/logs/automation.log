@@ -1,0 +1,833 @@
+2025-08-29 14:26:06 INFO  LoginSteps:33 - Navigating to login screen.
+2025-08-29 14:26:06 INFO  LoginSteps:37 - Login screen loaded successfully.
+2025-08-29 14:26:06 INFO  LoginSteps:50 - Running login test for - Scenario: missing_email
+2025-08-29 14:26:11 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:26:11 INFO  LoginSteps:50 - Running login test for - Scenario: missing_password
+2025-08-29 14:26:12 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:26:12 INFO  LoginSteps:50 - Running login test for - Scenario: invalid_login
+2025-08-29 14:26:15 INFO  LoginSteps:99 - Login result for Scenario :The email or password you entered is incorrect. Please try again.
+2025-08-29 14:26:15 INFO  LoginSteps:50 - Running login test for - Scenario: valid_login
+2025-08-29 14:26:27 INFO  LoginSteps:99 - Login result for Scenario :Login Passed
+2025-08-29 14:26:27 INFO  HomepageTitleSteps:22 - Initialized Homepage object for title validation.
+2025-08-29 14:26:28 INFO  HomepageTitleSteps:28 - Actual page title: Buy Furniture Online: Upto 70% off in India at Best Prices for your Home - Urban Ladder
+2025-08-29 14:26:28 INFO  HomepageTitleSteps:36 - Screenshot saved at: C:\FinalProject\cucumber_fp\Displayingbookshelves/screenshots/HomepageTitle_20250829_142628.png
+2025-08-29 14:26:28 INFO  SocialMediaSteps:37 - 🌐 Initialized SocialMedia page object.
+2025-08-29 14:26:35 INFO  SocialMediaSteps:43 - 🅕 Clicked Facebook icon. Page title: Urban Ladder | Facebook
+2025-08-29 14:26:39 INFO  SocialMediaSteps:50 - 🅟 Clicked Pinterest icon. Page title: Urban Ladder (urbanladder) - Profile | Pinterest
+2025-08-29 14:26:46 INFO  SocialMediaSteps:57 - 🅘 Clicked Instagram icon. Page title: Login • Instagram
+2025-08-29 14:26:46 INFO  SocialMediaSteps:63 - 🅕 Validating Facebook title...
+2025-08-29 14:26:46 INFO  SocialMediaSteps:65 - ✅ 🅕 Facebook title validation passed.
+2025-08-29 14:26:46 INFO  SocialMediaSteps:70 - 🅟 Validating Pinterest title...
+2025-08-29 14:26:46 INFO  SocialMediaSteps:72 - ✅ 🅟 Pinterest title validation passed.
+2025-08-29 14:26:46 INFO  SocialMediaSteps:77 - 🅘 Validating Instagram title...
+2025-08-29 14:26:46 INFO  SocialMediaSteps:79 - ✅ 🅘 Instagram title validation passed.
+2025-08-29 14:26:52 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:26:52 INFO  BookShelvesSteps:27 - Clicking on Bookshelves section...
+2025-08-29 14:26:55 INFO  BookShelvesSteps:29 - Clicked on Bookshelves section.
+2025-08-29 14:26:56 INFO  BookShelvesSteps:36 - Price filter applied.
+2025-08-29 14:26:56 INFO  BookShelvesSteps:41 - Selecting storage type: Open
+2025-08-29 14:26:56 INFO  BookShelvesSteps:44 - Open storage type selected.
+2025-08-29 14:26:56 INFO  BookShelvesSteps:53 - Applying filter: In Stock Only
+2025-08-29 14:26:56 INFO  BookShelvesSteps:56 - In Stock Only filter applied.
+2025-08-29 14:27:02 INFO  BookShelvesSteps:66 - Top 3 bookshelves extracted.
+2025-08-29 14:27:07 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:27:08 INFO  BookShelvesSteps:72 - Saved top 3 bookshelves to Excel sheet: Top3BookShelves
+2025-08-29 14:27:08 INFO  BookShelvesSteps:74 - Babylon Solid Wood Bookshelf In Walnut Finish - ₹3,926
+2025-08-29 14:27:08 INFO  BookShelvesSteps:74 - Megan Engineered Wood Bookshelf In Classic Walnut Finish - ₹2,939
+2025-08-29 14:27:08 INFO  BookShelvesSteps:74 - Hayden Engineered Wood Bookshelf In Classic Walnut Finish - ₹3,449
+2025-08-29 14:27:08 INFO  StudyChairSteps:29 - Navigating to Study Chairs section...
+2025-08-29 14:27:16 INFO  StudyChairSteps:33 - Validating extracted study chairs...
+2025-08-29 14:27:16 INFO  StudyChairSteps:39 - Chair: Aurelio Study Chair Without Headrest In Delft Blue Colour - Price: ₹6,544
+2025-08-29 14:27:16 INFO  StudyChairSteps:39 - Chair: Edmund Study Chair In Black Colour - Price: ₹8,504
+2025-08-29 14:27:16 INFO  StudyChairSteps:39 - Chair: Galen Study Chair In Black Colour - Price: ₹7,366
+2025-08-29 14:27:16 INFO  StudyChairSteps:45 - Saving study chairs to Excel sheet: TopStudyChairs
+2025-08-29 14:27:18 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:27:18 INFO  StudyChairSteps:47 - Top 3 study chairs successfully saved to Excel sheet: TopStudyChairs
+2025-08-29 14:27:18 INFO  BeingAtHomeSteps:28 - 🔍 Searching for products and opening category filter...
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:33 - 📋 Retrieved categories:
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Floor Lamps
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Table Lamps
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Carpets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Accent Chairs
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Door Curtains
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Ceiling Lights
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Side & End Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Ottomans & Stools
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Study Chair
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Coffee Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Fabric Sofa Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Sofa cum Bed
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Beds with Storage
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Window Curtains
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wall Lights
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wall Mirrors
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Room Divider
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wall Shelves
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Beds without Storage
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Mattresses
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Divans
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Benches
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Lounge Chairs
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bath Mats
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bedside Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Sofa Covers
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bedsheets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wall Decors
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Dining Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Planters
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Beds With Storage
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bookshelves
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Crockery Units
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Recliners
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - TV Units
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Photo Frames
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bunk Beds
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Chest of Drawers
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Showpieces
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Dining Chairs
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wall Clocks
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bar Cabinets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Study Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Cupboards
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Runners
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Study Table
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Shoe Rack
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Cribs
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wall Art
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Chandeliers
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Flower Vases
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - All 6 Seater Dining Table Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Candle Stand
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Cabinets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Console Table
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Prayer Units
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Comforters
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Dressers & Mirrors
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - All 4 Seater Dining Table Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Artificial Plants
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Beds Without Storage
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Chair
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Dinnerware
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Lamp Shades
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Bar Stools
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Bookshelves
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Cushion Cover
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Doormats
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kitchen Organizers
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Dhurries
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Futon
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Artificial Flowers
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Study Lamps
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Table Runners
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Blankets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Cushion Covers
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Storage
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Wardrobes
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Laptop Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Display Cabinets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Duvets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kitchen Wear
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - 2 & 3 Seater Dining Table Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - All 2 & 3 Seater Dining Table Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Balcony Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Loveseats
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Table Mat
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Balcony Chairs
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Breakfast Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Kids Bedside Tables
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - L Shaped Sofa Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Leatherette Sofa Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Mattress Protectors
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Single Beds
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Study Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:35 -  - Wooden Sofa Sets
+2025-08-29 14:27:25 INFO  BeingAtHomeSteps:41 - 📥 Extracting categories to save in Excel sheet: SearchCategories
+2025-08-29 14:27:26 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:27:26 INFO  BeingAtHomeSteps:45 - ✅ Categories successfully saved to Excel sheet: SearchCategories
+2025-08-29 14:27:41 INFO  ShippingAddresSteps:25 - 📦 Filling shipping address form with valid data from sheet: valid
+2025-08-29 14:27:41 INFO  ShippingAddress:56 - 📥 Reading valid shipping address data from Excel...
+2025-08-29 14:27:41 INFO  ExcelUtil:101 - Row 0:             Pincode |             Address |        Firstname |          lastname |               Mobile | 
+2025-08-29 14:27:41 INFO  ExcelUtil:101 - Row 1: 560001.0 | Bangalore | John | Doe | 9.898008776E9 | 
+2025-08-29 14:27:43 INFO  ShippingAddress:95 - 🔍 Submit button class attribute: continue button primary action-button
+2025-08-29 14:27:43 INFO  ShippingAddress:97 - ✅ 'Save and Continue' button is enabled for valid data.
+2025-08-29 14:27:43 INFO  ShippingAddresSteps:28 - ✅ Shipping address form filled with valid data.
+2025-08-29 14:27:43 INFO  ShippingAddresSteps:36 - 🔍 Checking if 'Save and Continue' button is enabled...
+2025-08-29 14:27:43 INFO  ShippingAddresSteps:39 - ✅ 'Save and Continue' button is enabled as expected.
+2025-08-29 14:27:43 INFO  ShippingAddresSteps:44 - 📦 Filling shipping address form with invalid data from sheet: Invalid
+2025-08-29 14:27:43 INFO  ShippingAddress:101 - 📥 Reading invalid shipping address data from Excel...
+2025-08-29 14:27:43 INFO  ExcelUtil:101 - Row 0: Pincode |   |   |   |   | 
+2025-08-29 14:27:43 INFO  ExcelUtil:101 - Row 1: 123098.0 | 
+2025-08-29 14:27:44 INFO  ShippingAddress:139 - 🔍 Submit button class attribute: continue button primary action-button disable
+2025-08-29 14:27:44 INFO  ShippingAddress:141 - ✅ 'Save and Continue' button is disabled for invalid data.
+2025-08-29 14:27:44 INFO  ShippingAddress:147 - ❗ Pincode error captured: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:27:44 INFO  ShippingAddresSteps:47 - ❌ Shipping address form filled with invalid data.
+2025-08-29 14:27:44 INFO  ShippingAddresSteps:55 - 🔍 Checking if 'Save and Continue' button is disabled and error message is shown...
+2025-08-29 14:27:44 INFO  ShippingAddresSteps:60 - ✅ 'Save and Continue' button is disabled and error message displayed: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:27:44 INFO  HelppageSteps:23 - 📘 Navigating to Help section and searching for delivery estimate...
+2025-08-29 14:27:46 INFO  HelppageSteps:26 - 🔍 Search executed on Help page.
+2025-08-29 14:27:46 INFO  HelppageSteps:31 - 📦 Validating presence of delivery estimate information...
+2025-08-29 14:27:47 INFO  HelppageSteps:34 - ✅ Delivery estimate information is displayed correctly.
+2025-08-29 14:36:54 INFO  LoginSteps:33 - Navigating to login screen.
+2025-08-29 14:36:55 INFO  LoginSteps:37 - Login screen loaded successfully.
+2025-08-29 14:36:55 INFO  LoginSteps:50 - Running login test for - Scenario: missing_email
+2025-08-29 14:36:59 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:36:59 INFO  LoginSteps:50 - Running login test for - Scenario: missing_password
+2025-08-29 14:37:00 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:37:00 INFO  LoginSteps:50 - Running login test for - Scenario: invalid_login
+2025-08-29 14:37:02 INFO  LoginSteps:99 - Login result for Scenario :The email or password you entered is incorrect. Please try again.
+2025-08-29 14:37:02 INFO  LoginSteps:50 - Running login test for - Scenario: valid_login
+2025-08-29 14:37:15 INFO  LoginSteps:99 - Login result for Scenario :Login Passed
+2025-08-29 14:37:15 INFO  HomepageTitleSteps:22 - Initialized Homepage object for title validation.
+2025-08-29 14:37:16 INFO  HomepageTitleSteps:28 - Actual page title: Buy Furniture Online: Upto 70% off in India at Best Prices for your Home - Urban Ladder
+2025-08-29 14:37:16 INFO  HomepageTitleSteps:36 - Screenshot saved at: C:\FinalProject\cucumber_fp\Displayingbookshelves/screenshots/HomepageTitle_20250829_143716.png
+2025-08-29 14:37:16 INFO  SocialMediaSteps:37 - Initialized SocialMedia page object.
+2025-08-29 14:37:20 INFO  SocialMediaSteps:43 - 🅕 Clicked Facebook icon. Page title: Urban Ladder | Facebook
+2025-08-29 14:37:23 INFO  SocialMediaSteps:50 - Clicked Pinterest icon. Page title: Urban Ladder (urbanladder) - Profile | Pinterest
+2025-08-29 14:37:27 INFO  SocialMediaSteps:57 - Clicked Instagram icon. Page title: Login • Instagram
+2025-08-29 14:37:27 INFO  SocialMediaSteps:63 - Validating Facebook title...
+2025-08-29 14:37:27 INFO  SocialMediaSteps:65 - Facebook title validation passed.
+2025-08-29 14:37:27 INFO  SocialMediaSteps:70 - Validating Pinterest title...
+2025-08-29 14:37:27 INFO  SocialMediaSteps:72 - Pinterest title validation passed.
+2025-08-29 14:37:27 INFO  SocialMediaSteps:77 - Validating Instagram title...
+2025-08-29 14:37:27 INFO  SocialMediaSteps:79 - Instagram title validation passed.
+2025-08-29 14:37:33 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:37:33 INFO  BookShelvesSteps:27 - Clicking on Bookshelves section...
+2025-08-29 14:37:35 INFO  BookShelvesSteps:29 - Clicked on Bookshelves section.
+2025-08-29 14:37:36 INFO  BookShelvesSteps:36 - Price filter applied.
+2025-08-29 14:37:36 INFO  BookShelvesSteps:41 - Selecting storage type: Open
+2025-08-29 14:37:36 INFO  BookShelvesSteps:44 - Open storage type selected.
+2025-08-29 14:37:36 INFO  BookShelvesSteps:53 - Applying filter: In Stock Only
+2025-08-29 14:37:37 INFO  BookShelvesSteps:56 - In Stock Only filter applied.
+2025-08-29 14:37:42 INFO  BookShelvesSteps:66 - Top 3 bookshelves extracted.
+2025-08-29 14:37:47 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:37:49 INFO  BookShelvesSteps:72 - Saved top 3 bookshelves to Excel sheet: Top3BookShelves
+2025-08-29 14:37:49 INFO  BookShelvesSteps:74 - Babylon Solid Wood Bookshelf In Walnut Finish - ₹3,926
+2025-08-29 14:37:49 INFO  BookShelvesSteps:74 - Megan Engineered Wood Bookshelf In Classic Walnut Finish - ₹2,939
+2025-08-29 14:37:49 INFO  BookShelvesSteps:74 - Hayden Engineered Wood Bookshelf In Classic Walnut Finish - ₹3,449
+2025-08-29 14:37:49 INFO  StudyChairSteps:29 - Navigating to Study Chairs section...
+2025-08-29 14:37:57 INFO  StudyChairSteps:33 - Validating extracted study chairs...
+2025-08-29 14:37:57 INFO  StudyChairSteps:39 - Chair: Aurelio Study Chair Without Headrest In Delft Blue Colour - Price: ₹6,544
+2025-08-29 14:37:57 INFO  StudyChairSteps:39 - Chair: Edmund Study Chair In Black Colour - Price: ₹8,504
+2025-08-29 14:37:57 INFO  StudyChairSteps:39 - Chair: Galen Study Chair In Black Colour - Price: ₹7,366
+2025-08-29 14:37:57 INFO  StudyChairSteps:45 - Saving study chairs to Excel sheet: TopStudyChairs
+2025-08-29 14:37:59 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:37:59 INFO  StudyChairSteps:47 - Top 3 study chairs successfully saved to Excel sheet: TopStudyChairs
+2025-08-29 14:37:59 INFO  BeingAtHomeSteps:28 - 🔍 Searching for products and opening category filter...
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:33 - 📋 Retrieved categories:
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Floor Lamps
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Table Lamps
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Carpets
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Accent Chairs
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Door Curtains
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Ceiling Lights
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Side & End Tables
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Ottomans & Stools
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Study Chair
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Coffee Tables
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Fabric Sofa Sets
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Sofa cum Bed
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Beds with Storage
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Window Curtains
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Wall Lights
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Wall Mirrors
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Room Divider
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Wall Shelves
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Beds without Storage
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Mattresses
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Divans
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Benches
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Lounge Chairs
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Bath Mats
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Bedside Tables
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Sofa Covers
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Bedsheets
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Wall Decors
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Dining Tables
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Planters
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Kids Beds With Storage
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Bookshelves
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Crockery Units
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Recliners
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - TV Units
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Photo Frames
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Bunk Beds
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Chest of Drawers
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Showpieces
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Dining Chairs
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Wall Clocks
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Bar Cabinets
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Study Tables
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Cupboards
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Runners
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Kids Study Table
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Shoe Rack
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Cribs
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Wall Art
+2025-08-29 14:38:07 INFO  BeingAtHomeSteps:35 -  - Chandeliers
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Flower Vases
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - All 6 Seater Dining Table Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Candle Stand
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Cabinets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Console Table
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Prayer Units
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Comforters
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Dressers & Mirrors
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - All 4 Seater Dining Table Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Artificial Plants
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Beds Without Storage
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Chair
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Dinnerware
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Lamp Shades
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Bar Stools
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Bookshelves
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Cushion Cover
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Doormats
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kitchen Organizers
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Dhurries
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Futon
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Artificial Flowers
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Study Lamps
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Table Runners
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Blankets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Cushion Covers
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Storage
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Wardrobes
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Laptop Tables
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Display Cabinets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Duvets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kitchen Wear
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - 2 & 3 Seater Dining Table Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - All 2 & 3 Seater Dining Table Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Balcony Tables
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Loveseats
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Table Mat
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Balcony Chairs
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Breakfast Tables
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Kids Bedside Tables
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - L Shaped Sofa Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Leatherette Sofa Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Mattress Protectors
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Single Beds
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Study Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:35 -  - Wooden Sofa Sets
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:41 - Extracting categories to save in Excel sheet: SearchCategories
+2025-08-29 14:38:08 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:38:08 INFO  BeingAtHomeSteps:45 - Categories successfully saved to Excel sheet: SearchCategories
+2025-08-29 14:38:20 INFO  ShippingAddresSteps:25 - Filling shipping address form with valid data from sheet: valid
+2025-08-29 14:38:20 INFO  ShippingAddress:56 - 📥 Reading valid shipping address data from Excel...
+2025-08-29 14:38:20 INFO  ExcelUtil:101 - Row 0:             Pincode |             Address |        Firstname |          lastname |               Mobile | 
+2025-08-29 14:38:20 INFO  ExcelUtil:101 - Row 1: 560001.0 | Bangalore | John | Doe | 9.898008776E9 | 
+2025-08-29 14:38:22 INFO  ShippingAddress:95 - 🔍 Submit button class attribute: continue button primary action-button
+2025-08-29 14:38:22 INFO  ShippingAddress:97 - ✅ 'Save and Continue' button is enabled for valid data.
+2025-08-29 14:38:22 INFO  ShippingAddresSteps:28 - Shipping address form filled with valid data.
+2025-08-29 14:38:22 INFO  ShippingAddresSteps:36 - Checking if 'Save and Continue' button is enabled...
+2025-08-29 14:38:22 INFO  ShippingAddresSteps:39 - 'Save and Continue' button is enabled as expected.
+2025-08-29 14:38:22 INFO  ShippingAddresSteps:44 - Filling shipping address form with invalid data from sheet: Invalid
+2025-08-29 14:38:22 INFO  ShippingAddress:101 - 📥 Reading invalid shipping address data from Excel...
+2025-08-29 14:38:22 INFO  ExcelUtil:101 - Row 0: Pincode |   |   |   |   | 
+2025-08-29 14:38:22 INFO  ExcelUtil:101 - Row 1: 123098.0 | 
+2025-08-29 14:38:23 INFO  ShippingAddress:139 - 🔍 Submit button class attribute: continue button primary action-button disable
+2025-08-29 14:38:23 INFO  ShippingAddress:141 - ✅ 'Save and Continue' button is disabled for invalid data.
+2025-08-29 14:38:23 INFO  ShippingAddress:147 - ❗ Pincode error captured: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:38:23 INFO  ShippingAddresSteps:47 - Shipping address form filled with invalid data.
+2025-08-29 14:38:23 INFO  ShippingAddresSteps:55 - Checking if 'Save and Continue' button is disabled and error message is shown...
+2025-08-29 14:38:23 INFO  ShippingAddresSteps:60 -  'Save and Continue' button is disabled and error message displayed: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:38:23 INFO  HelppageSteps:23 - Navigating to Help section and searching for delivery estimate...
+2025-08-29 14:38:26 INFO  HelppageSteps:26 - Search executed on Help page.
+2025-08-29 14:38:26 INFO  HelppageSteps:31 - Validating presence of delivery estimate information...
+2025-08-29 14:38:26 INFO  HelppageSteps:34 - Delivery estimate information is displayed correctly.
+2025-08-29 14:41:11 INFO  LoginSteps:33 - Navigating to login screen.
+2025-08-29 14:41:12 INFO  LoginSteps:37 - Login screen loaded successfully.
+2025-08-29 14:41:12 INFO  LoginSteps:50 - Running login test for - Scenario: missing_email
+2025-08-29 14:41:17 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:41:17 INFO  LoginSteps:50 - Running login test for - Scenario: missing_password
+2025-08-29 14:41:18 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:41:18 INFO  LoginSteps:50 - Running login test for - Scenario: invalid_login
+2025-08-29 14:41:20 INFO  LoginSteps:99 - Login result for Scenario :The email or password you entered is incorrect. Please try again.
+2025-08-29 14:41:20 INFO  LoginSteps:50 - Running login test for - Scenario: valid_login
+2025-08-29 14:41:33 INFO  LoginSteps:99 - Login result for Scenario :Login Passed
+2025-08-29 14:41:33 INFO  HomepageTitleSteps:22 - Initialized Homepage object for title validation.
+2025-08-29 14:41:33 INFO  HomepageTitleSteps:28 - Actual page title: Buy Furniture Online: Upto 70% off in India at Best Prices for your Home - Urban Ladder
+2025-08-29 14:41:33 INFO  HomepageTitleSteps:36 - Screenshot saved at: C:\FinalProject\cucumber_fp\Displayingbookshelves/screenshots/HomepageTitle_20250829_144133.png
+2025-08-29 14:41:33 INFO  SocialMediaSteps:37 - Initialized SocialMedia page object.
+2025-08-29 14:41:38 INFO  SocialMediaSteps:43 - Clicked Facebook icon. Page title: Urban Ladder | Facebook
+2025-08-29 14:41:41 INFO  SocialMediaSteps:50 - Clicked Pinterest icon. Page title: Urban Ladder (urbanladder) - Profile | Pinterest
+2025-08-29 14:41:45 INFO  SocialMediaSteps:57 - Clicked Instagram icon. Page title: Login • Instagram
+2025-08-29 14:41:45 INFO  SocialMediaSteps:63 - Validating Facebook title...
+2025-08-29 14:41:45 INFO  SocialMediaSteps:65 - Facebook title validation passed.
+2025-08-29 14:41:45 INFO  SocialMediaSteps:70 - Validating Pinterest title...
+2025-08-29 14:41:45 INFO  SocialMediaSteps:72 - Pinterest title validation passed.
+2025-08-29 14:41:45 INFO  SocialMediaSteps:77 - Validating Instagram title...
+2025-08-29 14:41:45 INFO  SocialMediaSteps:79 - Instagram title validation passed.
+2025-08-29 14:41:50 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:41:50 INFO  BookShelvesSteps:27 - Clicking on Bookshelves section...
+2025-08-29 14:41:53 INFO  BookShelvesSteps:29 - Clicked on Bookshelves section.
+2025-08-29 14:41:54 INFO  BookShelvesSteps:36 - Price filter applied.
+2025-08-29 14:41:54 INFO  BookShelvesSteps:41 - Selecting storage type: Open
+2025-08-29 14:41:54 INFO  BookShelvesSteps:44 - Open storage type selected.
+2025-08-29 14:41:54 INFO  BookShelvesSteps:53 - Applying filter: In Stock Only
+2025-08-29 14:41:54 INFO  BookShelvesSteps:56 - In Stock Only filter applied.
+2025-08-29 14:41:59 INFO  BookShelvesSteps:66 - Top 3 bookshelves extracted.
+2025-08-29 14:42:05 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:42:06 INFO  BookShelvesSteps:72 - Saved top 3 bookshelves to Excel sheet: Top3BookShelves
+2025-08-29 14:42:06 INFO  BookShelvesSteps:74 - Babylon Solid Wood Bookshelf In Walnut Finish - ₹3,926
+2025-08-29 14:42:06 INFO  BookShelvesSteps:74 - Megan Engineered Wood Bookshelf In Classic Walnut Finish - ₹2,939
+2025-08-29 14:42:06 INFO  BookShelvesSteps:74 - Hayden Engineered Wood Bookshelf In Classic Walnut Finish - ₹3,449
+2025-08-29 14:42:06 INFO  StudyChairSteps:29 - Navigating to Study Chairs section...
+2025-08-29 14:42:20 INFO  BeingAtHomeSteps:28 - Searching for products and opening category filter...
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:33 - Retrieved categories:
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Floor Lamps
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Table Lamps
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Carpets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Accent Chairs
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Door Curtains
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Ceiling Lights
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Side & End Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Ottomans & Stools
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Study Chair
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Coffee Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Fabric Sofa Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Sofa cum Bed
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Beds with Storage
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Window Curtains
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wall Lights
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wall Mirrors
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Room Divider
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wall Shelves
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Beds without Storage
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Mattresses
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Divans
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Benches
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Lounge Chairs
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bath Mats
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bedside Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Sofa Covers
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bedsheets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wall Decors
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Dining Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Planters
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Beds With Storage
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bookshelves
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Crockery Units
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Recliners
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - TV Units
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Photo Frames
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bunk Beds
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Chest of Drawers
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Showpieces
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Dining Chairs
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wall Clocks
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bar Cabinets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Study Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Cupboards
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Runners
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Study Table
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Shoe Rack
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Cribs
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wall Art
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Chandeliers
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Flower Vases
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - All 6 Seater Dining Table Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Candle Stand
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Cabinets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Console Table
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Prayer Units
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Comforters
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Dressers & Mirrors
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - All 4 Seater Dining Table Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Artificial Plants
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Beds Without Storage
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Chair
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Dinnerware
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Lamp Shades
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Bar Stools
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Bookshelves
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Cushion Cover
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Doormats
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kitchen Organizers
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Dhurries
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Futon
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Artificial Flowers
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Study Lamps
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Table Runners
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Blankets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Cushion Covers
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Storage
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Wardrobes
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Laptop Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Display Cabinets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Duvets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kitchen Wear
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - 2 & 3 Seater Dining Table Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - All 2 & 3 Seater Dining Table Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Balcony Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Loveseats
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Table Mat
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Balcony Chairs
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Breakfast Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Kids Bedside Tables
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - L Shaped Sofa Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Leatherette Sofa Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Mattress Protectors
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Single Beds
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Study Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:35 -  - Wooden Sofa Sets
+2025-08-29 14:42:28 INFO  BeingAtHomeSteps:41 - Extracting categories to save in Excel sheet: SearchCategories
+2025-08-29 14:42:29 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:42:29 INFO  BeingAtHomeSteps:45 - Categories successfully saved to Excel sheet: SearchCategories
+2025-08-29 14:42:41 INFO  ShippingAddresSteps:25 - Filling shipping address form with valid data from sheet: valid
+2025-08-29 14:42:41 INFO  ShippingAddress:56 - 📥 Reading valid shipping address data from Excel...
+2025-08-29 14:42:41 INFO  ExcelUtil:101 - Row 0:             Pincode |             Address |        Firstname |          lastname |               Mobile | 
+2025-08-29 14:42:41 INFO  ExcelUtil:101 - Row 1: 560001.0 | Bangalore | John | Doe | 9.898008776E9 | 
+2025-08-29 14:42:43 INFO  ShippingAddress:95 - 🔍 Submit button class attribute: continue button primary action-button
+2025-08-29 14:42:43 INFO  ShippingAddress:97 - ✅ 'Save and Continue' button is enabled for valid data.
+2025-08-29 14:42:43 INFO  ShippingAddresSteps:28 - Shipping address form filled with valid data.
+2025-08-29 14:42:43 INFO  ShippingAddresSteps:36 - Checking if 'Save and Continue' button is enabled...
+2025-08-29 14:42:43 INFO  ShippingAddresSteps:39 - 'Save and Continue' button is enabled as expected.
+2025-08-29 14:42:43 INFO  ShippingAddresSteps:44 - Filling shipping address form with invalid data from sheet: Invalid
+2025-08-29 14:42:43 INFO  ShippingAddress:101 - 📥 Reading invalid shipping address data from Excel...
+2025-08-29 14:42:43 INFO  ExcelUtil:101 - Row 0: Pincode |   |   |   |   | 
+2025-08-29 14:42:43 INFO  ExcelUtil:101 - Row 1: 123098.0 | 
+2025-08-29 14:42:44 INFO  ShippingAddress:139 - 🔍 Submit button class attribute: continue button primary action-button disable
+2025-08-29 14:42:44 INFO  ShippingAddress:141 - ✅ 'Save and Continue' button is disabled for invalid data.
+2025-08-29 14:42:44 INFO  ShippingAddress:147 - ❗ Pincode error captured: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:42:44 INFO  ShippingAddresSteps:47 - Shipping address form filled with invalid data.
+2025-08-29 14:42:44 INFO  ShippingAddresSteps:55 - Checking if 'Save and Continue' button is disabled and error message is shown...
+2025-08-29 14:42:44 INFO  ShippingAddresSteps:60 -  'Save and Continue' button is disabled and error message displayed: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:42:44 INFO  HelppageSteps:23 - Navigating to Help section and searching for delivery estimate...
+2025-08-29 14:42:46 INFO  HelppageSteps:26 - Search executed on Help page.
+2025-08-29 14:42:46 INFO  HelppageSteps:31 - Validating presence of delivery estimate information...
+2025-08-29 14:42:47 INFO  HelppageSteps:34 - Delivery estimate information is displayed correctly.
+2025-08-29 14:44:06 INFO  LoginSteps:33 - Navigating to login screen.
+2025-08-29 14:44:07 INFO  LoginSteps:37 - Login screen loaded successfully.
+2025-08-29 14:44:07 INFO  LoginSteps:50 - Running login test for - Scenario: missing_email
+2025-08-29 14:44:11 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:44:11 INFO  LoginSteps:50 - Running login test for - Scenario: missing_password
+2025-08-29 14:44:13 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:44:13 INFO  LoginSteps:50 - Running login test for - Scenario: invalid_login
+2025-08-29 14:44:15 INFO  LoginSteps:99 - Login result for Scenario :The email or password you entered is incorrect. Please try again.
+2025-08-29 14:44:15 INFO  LoginSteps:50 - Running login test for - Scenario: valid_login
+2025-08-29 14:44:27 INFO  LoginSteps:99 - Login result for Scenario :Login Passed
+2025-08-29 14:44:27 INFO  HomepageTitleSteps:22 - Initialized Homepage object for title validation.
+2025-08-29 14:44:27 INFO  HomepageTitleSteps:28 - Actual page title: Buy Furniture Online: Upto 70% off in India at Best Prices for your Home - Urban Ladder
+2025-08-29 14:44:28 INFO  HomepageTitleSteps:36 - Screenshot saved at: C:\FinalProject\cucumber_fp\Displayingbookshelves/screenshots/HomepageTitle_20250829_144428.png
+2025-08-29 14:44:28 INFO  SocialMediaSteps:37 - Initialized SocialMedia page object.
+2025-08-29 14:44:32 INFO  SocialMediaSteps:43 - Clicked Facebook icon. Page title: Urban Ladder | Facebook
+2025-08-29 14:44:35 INFO  SocialMediaSteps:50 - Clicked Pinterest icon. Page title: Urban Ladder (urbanladder) - Profile | Pinterest
+2025-08-29 14:44:39 INFO  SocialMediaSteps:57 - Clicked Instagram icon. Page title: Login • Instagram
+2025-08-29 14:44:39 INFO  SocialMediaSteps:63 - Validating Facebook title...
+2025-08-29 14:44:39 INFO  SocialMediaSteps:65 - Facebook title validation passed.
+2025-08-29 14:44:39 INFO  SocialMediaSteps:70 - Validating Pinterest title...
+2025-08-29 14:44:39 INFO  SocialMediaSteps:72 - Pinterest title validation passed.
+2025-08-29 14:44:39 INFO  SocialMediaSteps:77 - Validating Instagram title...
+2025-08-29 14:44:39 INFO  SocialMediaSteps:79 - Instagram title validation passed.
+2025-08-29 14:44:45 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:44:45 INFO  BookShelvesSteps:27 - Clicking on Bookshelves section...
+2025-08-29 14:44:47 INFO  BookShelvesSteps:29 - Clicked on Bookshelves section.
+2025-08-29 14:44:48 INFO  BookShelvesSteps:36 - Price filter applied.
+2025-08-29 14:44:48 INFO  BookShelvesSteps:41 - Selecting storage type: Open
+2025-08-29 14:44:48 INFO  BookShelvesSteps:44 - Open storage type selected.
+2025-08-29 14:44:48 INFO  BookShelvesSteps:53 - Applying filter: In Stock Only
+2025-08-29 14:44:49 INFO  BookShelvesSteps:56 - In Stock Only filter applied.
+2025-08-29 14:44:54 INFO  BookShelvesSteps:66 - Top 3 bookshelves extracted.
+2025-08-29 14:44:59 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:45:01 INFO  BookShelvesSteps:72 - Saved top 3 bookshelves to Excel sheet: Top3BookShelves
+2025-08-29 14:45:01 INFO  BookShelvesSteps:74 - Babylon Solid Wood Bookshelf In Walnut Finish - ₹3,926
+2025-08-29 14:45:01 INFO  BookShelvesSteps:74 - Megan Engineered Wood Bookshelf In Classic Walnut Finish - ₹2,939
+2025-08-29 14:45:01 INFO  BookShelvesSteps:74 - Hayden Engineered Wood Bookshelf In Classic Walnut Finish - ₹3,449
+2025-08-29 14:45:01 INFO  StudyChairSteps:29 - Navigating to Study Chairs section...
+2025-08-29 14:45:08 INFO  StudyChairSteps:33 - Validating extracted study chairs...
+2025-08-29 14:45:08 INFO  StudyChairSteps:39 - Chair: Aurelio Study Chair Without Headrest In Delft Blue Colour - Price: ₹6,544
+2025-08-29 14:45:08 INFO  StudyChairSteps:39 - Chair: Edmund Study Chair In Black Colour - Price: ₹8,504
+2025-08-29 14:45:08 INFO  StudyChairSteps:39 - Chair: Galen Study Chair In Black Colour - Price: ₹7,366
+2025-08-29 14:45:08 INFO  StudyChairSteps:45 - Saving study chairs to Excel sheet: TopStudyChairs
+2025-08-29 14:45:11 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:45:11 INFO  StudyChairSteps:47 - Top 3 study chairs successfully saved to Excel sheet: TopStudyChairs
+2025-08-29 14:45:11 INFO  BeingAtHomeSteps:28 - Searching for products and opening category filter...
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:33 - Retrieved categories:
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Floor Lamps
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Table Lamps
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Carpets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Accent Chairs
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Door Curtains
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Ceiling Lights
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Side & End Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Ottomans & Stools
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Study Chair
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Coffee Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Fabric Sofa Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Sofa cum Bed
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Beds with Storage
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Window Curtains
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wall Lights
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wall Mirrors
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Room Divider
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wall Shelves
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Beds without Storage
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Mattresses
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Divans
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Benches
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Lounge Chairs
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bath Mats
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bedside Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Sofa Covers
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bedsheets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wall Decors
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Dining Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Planters
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Beds With Storage
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bookshelves
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Crockery Units
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Recliners
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - TV Units
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Photo Frames
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bunk Beds
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Chest of Drawers
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Showpieces
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Dining Chairs
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wall Clocks
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bar Cabinets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Study Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Cupboards
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Runners
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Study Table
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Shoe Rack
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Cribs
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wall Art
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Chandeliers
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Flower Vases
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - All 6 Seater Dining Table Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Candle Stand
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Cabinets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Console Table
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Prayer Units
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Comforters
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Dressers & Mirrors
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - All 4 Seater Dining Table Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Artificial Plants
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Beds Without Storage
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Chair
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Dinnerware
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Lamp Shades
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Bar Stools
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Bookshelves
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Cushion Cover
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Doormats
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kitchen Organizers
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Dhurries
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Futon
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Artificial Flowers
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Study Lamps
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Table Runners
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Blankets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Cushion Covers
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Storage
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Wardrobes
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Laptop Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Display Cabinets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Duvets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kitchen Wear
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - 2 & 3 Seater Dining Table Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - All 2 & 3 Seater Dining Table Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Balcony Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Loveseats
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Table Mat
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Balcony Chairs
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Breakfast Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Kids Bedside Tables
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - L Shaped Sofa Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Leatherette Sofa Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Mattress Protectors
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Single Beds
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Study Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:35 -  - Wooden Sofa Sets
+2025-08-29 14:45:17 INFO  BeingAtHomeSteps:41 - Extracting categories to save in Excel sheet: SearchCategories
+2025-08-29 14:45:18 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:45:18 INFO  BeingAtHomeSteps:45 - Categories successfully saved to Excel sheet: SearchCategories
+2025-08-29 14:45:32 INFO  ShippingAddresSteps:25 - Filling shipping address form with valid data from sheet: valid
+2025-08-29 14:45:32 INFO  ShippingAddress:56 - 📥 Reading valid shipping address data from Excel...
+2025-08-29 14:45:32 INFO  ExcelUtil:101 - Row 0:             Pincode |             Address |        Firstname |          lastname |               Mobile | 
+2025-08-29 14:45:32 INFO  ExcelUtil:101 - Row 1: 560001.0 | Bangalore | John | Doe | 9.898008776E9 | 
+2025-08-29 14:45:33 INFO  ShippingAddress:95 - 🔍 Submit button class attribute: continue button primary action-button
+2025-08-29 14:45:33 INFO  ShippingAddress:97 - ✅ 'Save and Continue' button is enabled for valid data.
+2025-08-29 14:45:33 INFO  ShippingAddresSteps:28 - Shipping address form filled with valid data.
+2025-08-29 14:45:33 INFO  ShippingAddresSteps:36 - Checking if 'Save and Continue' button is enabled...
+2025-08-29 14:45:33 INFO  ShippingAddresSteps:39 - 'Save and Continue' button is enabled as expected.
+2025-08-29 14:45:33 INFO  ShippingAddresSteps:44 - Filling shipping address form with invalid data from sheet: Invalid
+2025-08-29 14:45:33 INFO  ShippingAddress:101 - 📥 Reading invalid shipping address data from Excel...
+2025-08-29 14:45:34 INFO  ExcelUtil:101 - Row 0: Pincode |   |   |   |   | 
+2025-08-29 14:45:34 INFO  ExcelUtil:101 - Row 1: 123098.0 | 
+2025-08-29 14:45:35 INFO  ShippingAddress:139 - 🔍 Submit button class attribute: continue button primary action-button
+2025-08-29 14:45:35 INFO  HelppageSteps:23 - Navigating to Help section and searching for delivery estimate...
+2025-08-29 14:45:37 INFO  HelppageSteps:26 - Search executed on Help page.
+2025-08-29 14:45:37 INFO  HelppageSteps:31 - Validating presence of delivery estimate information...
+2025-08-29 14:45:37 INFO  HelppageSteps:34 - Delivery estimate information is displayed correctly.
+2025-08-29 14:47:17 INFO  LoginSteps:33 - Navigating to login screen.
+2025-08-29 14:47:17 INFO  LoginSteps:37 - Login screen loaded successfully.
+2025-08-29 14:47:17 INFO  LoginSteps:50 - Running login test for - Scenario: missing_email
+2025-08-29 14:47:22 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:47:22 INFO  LoginSteps:50 - Running login test for - Scenario: missing_password
+2025-08-29 14:47:23 INFO  LoginSteps:99 - Login result for Scenario :This field is required.
+2025-08-29 14:47:23 INFO  LoginSteps:50 - Running login test for - Scenario: invalid_login
+2025-08-29 14:47:25 INFO  LoginSteps:99 - Login result for Scenario :The email or password you entered is incorrect. Please try again.
+2025-08-29 14:47:25 INFO  LoginSteps:50 - Running login test for - Scenario: valid_login
+2025-08-29 14:47:38 INFO  LoginSteps:99 - Login result for Scenario :Login Passed
+2025-08-29 14:47:38 INFO  HomepageTitleSteps:22 - Initialized Homepage object for title validation.
+2025-08-29 14:47:38 INFO  HomepageTitleSteps:28 - Actual page title: Buy Furniture Online: Upto 70% off in India at Best Prices for your Home - Urban Ladder
+2025-08-29 14:47:38 INFO  HomepageTitleSteps:36 - Screenshot saved at: C:\FinalProject\cucumber_fp\Displayingbookshelves/screenshots/HomepageTitle_20250829_144738.png
+2025-08-29 14:47:39 INFO  SocialMediaSteps:37 - Initialized SocialMedia page object.
+2025-08-29 14:47:42 INFO  SocialMediaSteps:43 - Clicked Facebook icon. Page title: Urban Ladder | Facebook
+2025-08-29 14:47:46 INFO  SocialMediaSteps:50 - Clicked Pinterest icon. Page title: Urban Ladder (urbanladder) - Profile | Pinterest
+2025-08-29 14:47:52 INFO  SocialMediaSteps:57 - Clicked Instagram icon. Page title: Login • Instagram
+2025-08-29 14:47:52 INFO  SocialMediaSteps:63 - Validating Facebook title...
+2025-08-29 14:47:52 INFO  SocialMediaSteps:65 - Facebook title validation passed.
+2025-08-29 14:47:52 INFO  SocialMediaSteps:70 - Validating Pinterest title...
+2025-08-29 14:47:52 INFO  SocialMediaSteps:72 - Pinterest title validation passed.
+2025-08-29 14:47:52 INFO  SocialMediaSteps:77 - Validating Instagram title...
+2025-08-29 14:47:52 INFO  SocialMediaSteps:79 - Instagram title validation passed.
+2025-08-29 14:47:58 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:47:58 INFO  BookShelvesSteps:27 - Clicking on Bookshelves section...
+2025-08-29 14:48:00 INFO  BookShelvesSteps:29 - Clicked on Bookshelves section.
+2025-08-29 14:48:02 INFO  BookShelvesSteps:36 - Price filter applied.
+2025-08-29 14:48:02 INFO  BookShelvesSteps:41 - Selecting storage type: Open
+2025-08-29 14:48:02 INFO  BookShelvesSteps:44 - Open storage type selected.
+2025-08-29 14:48:02 INFO  BookShelvesSteps:53 - Applying filter: In Stock Only
+2025-08-29 14:48:02 INFO  BookShelvesSteps:56 - In Stock Only filter applied.
+2025-08-29 14:48:07 INFO  BookShelvesSteps:66 - Top 3 bookshelves extracted.
+2025-08-29 14:48:13 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:48:14 INFO  BookShelvesSteps:72 - Saved top 3 bookshelves to Excel sheet: Top3BookShelves
+2025-08-29 14:48:14 INFO  BookShelvesSteps:74 - Babylon Solid Wood Bookshelf In Walnut Finish - ₹3,926
+2025-08-29 14:48:14 INFO  BookShelvesSteps:74 - Megan Engineered Wood Bookshelf In Classic Walnut Finish - ₹2,939
+2025-08-29 14:48:14 INFO  BookShelvesSteps:74 - Hayden Engineered Wood Bookshelf In Classic Walnut Finish - ₹3,449
+2025-08-29 14:48:14 INFO  StudyChairSteps:29 - Navigating to Study Chairs section...
+2025-08-29 14:48:22 INFO  StudyChairSteps:33 - Validating extracted study chairs...
+2025-08-29 14:48:22 INFO  StudyChairSteps:39 - Chair: Aurelio Study Chair Without Headrest In Delft Blue Colour - Price: ₹6,544
+2025-08-29 14:48:22 INFO  StudyChairSteps:39 - Chair: Edmund Study Chair In Black Colour - Price: ₹8,504
+2025-08-29 14:48:22 INFO  StudyChairSteps:39 - Chair: Galen Study Chair In Black Colour - Price: ₹7,366
+2025-08-29 14:48:22 INFO  StudyChairSteps:45 - Saving study chairs to Excel sheet: TopStudyChairs
+2025-08-29 14:48:24 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:48:24 INFO  StudyChairSteps:47 - Top 3 study chairs successfully saved to Excel sheet: TopStudyChairs
+2025-08-29 14:48:24 INFO  BeingAtHomeSteps:28 - Searching for products and opening category filter...
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:33 - Retrieved categories:
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Floor Lamps
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Table Lamps
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Carpets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Accent Chairs
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Door Curtains
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Ceiling Lights
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Side & End Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Ottomans & Stools
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Study Chair
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Coffee Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Fabric Sofa Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Sofa cum Bed
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Beds with Storage
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Window Curtains
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wall Lights
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wall Mirrors
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Room Divider
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wall Shelves
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Beds without Storage
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Mattresses
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Divans
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Benches
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Lounge Chairs
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bath Mats
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bedside Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Sofa Covers
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bedsheets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wall Decors
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Dining Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Planters
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Beds With Storage
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bookshelves
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Crockery Units
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Recliners
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - TV Units
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Photo Frames
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bunk Beds
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Chest of Drawers
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Showpieces
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Dining Chairs
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wall Clocks
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bar Cabinets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Study Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Cupboards
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Runners
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Study Table
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Shoe Rack
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Cribs
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wall Art
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Chandeliers
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Flower Vases
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - All 6 Seater Dining Table Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Candle Stand
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Cabinets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Console Table
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Prayer Units
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Comforters
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Dressers & Mirrors
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - All 4 Seater Dining Table Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Artificial Plants
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Beds Without Storage
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Chair
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Dinnerware
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Lamp Shades
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Bar Stools
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Bookshelves
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Cushion Cover
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Doormats
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kitchen Organizers
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Dhurries
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Futon
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Artificial Flowers
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Study Lamps
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Table Runners
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Blankets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Cushion Covers
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Storage
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Wardrobes
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Laptop Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Display Cabinets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Duvets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kitchen Wear
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - 2 & 3 Seater Dining Table Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - All 2 & 3 Seater Dining Table Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Balcony Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Loveseats
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Table Mat
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Balcony Chairs
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Breakfast Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Kids Bedside Tables
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - L Shaped Sofa Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Leatherette Sofa Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Mattress Protectors
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Single Beds
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Study Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:35 -  - Wooden Sofa Sets
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:41 - Extracting categories to save in Excel sheet: SearchCategories
+2025-08-29 14:48:31 INFO  ExcelUtil:52 - Excel file successfully written to: src/test/resources/testdata/Urbanlader_Writer.xlsx
+2025-08-29 14:48:31 INFO  BeingAtHomeSteps:45 - Categories successfully saved to Excel sheet: SearchCategories
+2025-08-29 14:48:44 INFO  ShippingAddresSteps:25 - Filling shipping address form with valid data from sheet: valid
+2025-08-29 14:48:44 INFO  ShippingAddress:56 - 📥 Reading valid shipping address data from Excel...
+2025-08-29 14:48:44 INFO  ExcelUtil:101 - Row 0:             Pincode |             Address |        Firstname |          lastname |               Mobile | 
+2025-08-29 14:48:44 INFO  ExcelUtil:101 - Row 1: 560001.0 | Bangalore | John | Doe | 9.898008776E9 | 
+2025-08-29 14:48:45 INFO  ShippingAddress:95 - 🔍 Submit button class attribute: continue button primary action-button
+2025-08-29 14:48:45 INFO  ShippingAddress:97 - ✅ 'Save and Continue' button is enabled for valid data.
+2025-08-29 14:48:45 INFO  ShippingAddresSteps:28 - Shipping address form filled with valid data.
+2025-08-29 14:48:45 INFO  ShippingAddresSteps:36 - Checking if 'Save and Continue' button is enabled...
+2025-08-29 14:48:46 INFO  ShippingAddresSteps:39 - 'Save and Continue' button is enabled as expected.
+2025-08-29 14:48:46 INFO  ShippingAddresSteps:44 - Filling shipping address form with invalid data from sheet: Invalid
+2025-08-29 14:48:46 INFO  ShippingAddress:101 - 📥 Reading invalid shipping address data from Excel...
+2025-08-29 14:48:46 INFO  ExcelUtil:101 - Row 0: Pincode |   |   |   |   | 
+2025-08-29 14:48:46 INFO  ExcelUtil:101 - Row 1: 123098.0 | 
+2025-08-29 14:48:47 INFO  ShippingAddress:139 - 🔍 Submit button class attribute: continue button primary action-button disable
+2025-08-29 14:48:47 INFO  ShippingAddress:141 - ✅ 'Save and Continue' button is disabled for invalid data.
+2025-08-29 14:48:47 INFO  ShippingAddress:147 - ❗ Pincode error captured: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:48:47 INFO  ShippingAddresSteps:47 - Shipping address form filled with invalid data.
+2025-08-29 14:48:47 INFO  ShippingAddresSteps:55 - Checking if 'Save and Continue' button is disabled and error message is shown...
+2025-08-29 14:48:47 INFO  ShippingAddresSteps:60 -  'Save and Continue' button is disabled and error message displayed: Sorry! We don't ship to this pincode currently.
+2025-08-29 14:48:47 INFO  HelppageSteps:23 - Navigating to Help section and searching for delivery estimate...
+2025-08-29 14:48:49 INFO  HelppageSteps:26 - Search executed on Help page.
+2025-08-29 14:48:49 INFO  HelppageSteps:31 - Validating presence of delivery estimate information...
+2025-08-29 14:48:49 INFO  HelppageSteps:34 - Delivery estimate information is displayed correctly.
